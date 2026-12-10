@@ -73,7 +73,7 @@ Instead of clicking single destinations one by one, left-click and drag across t
 <tr>
 <td valign="top">
 
-https://github.com/user-attachments/assets/7cc6ebf4-9ce2-4c65-abc9-43bb950f9a88
+https://github.com/user-attachments/assets/f6fa085b-bae9-463f-a66b-41c03ebeb2ed
 
 - Tracks your exact drawn curve with a `1.8 m` rolling window, `3.0 m` local costmap detour, and `BackUp → Wait` recovery.
 - [Download MP4](media/follow_path.mp4)
@@ -81,7 +81,7 @@ https://github.com/user-attachments/assets/7cc6ebf4-9ce2-4c65-abc9-43bb950f9a88
 </td>
 <td valign="top">
 
-https://github.com/user-attachments/assets/52c939ca-94c2-4621-a320-618f4fb20429
+https://github.com/user-attachments/assets/07cba6e8-27e8-479b-b6b1-fa7ad2b87241
 
 - Routes through sampled waypoints via Nav2's global planner (`SmacPlanner2D`) and Behavior Tree recoveries.
 - [Download MP4](media/navigate_to_pose.mp4)
