@@ -1,0 +1,12 @@
+<library path="rviz_freehand_path">
+  <class name="rviz_freehand_path/FreehandPathTool"
+         type="rviz_freehand_path::FreehandPathTool"
+         base_class_type="rviz_common::Tool">
+    <description>Draw a freehand path on the XY plane and publish nav_msgs/Path.</description>
+  </class>
+  <class name="rviz_freehand_path/FreehandPanel"
+         type="rviz_freehand_path::FreehandPanel"
+         base_class_type="rviz_common::Panel">
+    <description>Control panel for freehand Nav2 navigation status, mode switching, cancel, and path replay.</description>
+  </class>
+</library>
