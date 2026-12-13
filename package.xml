@@ -4,7 +4,7 @@
   <name>rviz_freehand_path</name>
   <version>0.2.0</version>
   <description>Open-source RViz2 tool plugin and fast C++ Nav2 bridge for drawing smooth freehand trajectories on the XY plane.</description>
-  <maintainer email="maintainer@frictiondynamics.com">Friction Dynamics</maintainer>
+  <maintainer email="hello@frictiondynamics.in">Friction Dynamics</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
