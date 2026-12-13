@@ -128,7 +128,7 @@ Clone or copy `rviz_freehand_path` into your ROS 2 workspace `src/` folder and b
 
 ```bash
 cd ~/your_ws/src
-# git clone <repo-url> rviz_freehand_path
+git clone https://github.com/Friction-Dynamics/rviz2_freehand_path.git rviz_freehand_path
 cd ~/your_ws
 source /opt/ros/$ROS_DISTRO/setup.bash
 rosdep install --from-paths src --ignore-src -r -y
@@ -247,4 +247,4 @@ freehand_follower = Node(
 
 - **Code:** `src/` (`freehand_path_tool.cpp`, `freehand_panel.cpp`, `freehand_path_follower.cpp`), `include/rviz_freehand_path/freehand_panel.hpp`, `launch/freehand_navigation.launch.py`, `scripts/freehand_path_follower.py`
 - **Assets:** `icons/classes/FreehandPathTool.svg`, `media/` (`tool_icon.png`, `Freehand_panel.png`, `Freehand_path.png`, `follow_path.mp4`, `navigate_to_pose.mp4`)
-- **Docs:** [ARCHITECTURE.md](ARCHITECTURE.md) · [CHANGELOG.md](CHANGELOG.md) · [LICENSE](LICENSE) (Apache-2.0)
+- **Docs:** [ARCHITECTURE.md](ARCHITECTURE.md) · [LICENSE](LICENSE) (Apache-2.0)
